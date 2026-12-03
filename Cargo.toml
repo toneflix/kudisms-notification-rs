@@ -1,6 +1,6 @@
 [package]
 name = "kudisms-notification"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2024"
 rust-version = "1.99"
 description = "A KudiSMS notification channel for Laravel Rust, with SMS, voice and text to speech messages."
