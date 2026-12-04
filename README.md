@@ -5,7 +5,7 @@ A [Laravel Rust](https://laravel.com/rust) notification channel for [KudiSMS](ht
 ## Requirements
 
 - Rust 1.99 or newer
-- `laravel-rust` 0.1
+- `laravel-rust` 0.2
 
 ## Installation
 
